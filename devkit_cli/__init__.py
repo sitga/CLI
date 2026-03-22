@@ -1,0 +1,2 @@
+# devkit_cli 包初始化文件
+__version__ = "1.0.0"
