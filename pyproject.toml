@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devkit-cli"
+version = "1.0.0"
+description = "开发者工具集命令行工具 - 系统信息、文件操作、任务管理"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Developer"}
+]
+keywords = ["cli", "developer-tools", "typer", "rich"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Utilities",
+    "Topic :: Software Development",
+]
+
+dependencies = [
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "psutil>=5.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "ruff>=0.0.260",
+]
+
+[project.scripts]
+devkit = "devkit_cli.main:cli"
+
+[project.urls]
+Homepage = "https://github.com/developer/devkit-cli"
+Documentation = "https://github.com/developer/devkit-cli#readme"
+Repository = "https://github.com/developer/devkit-cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["devkit_cli*"]
+
+[tool.setuptools.package-data]
+devkit_cli = ["py.typed"]
