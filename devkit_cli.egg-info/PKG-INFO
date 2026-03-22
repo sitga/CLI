@@ -1,0 +1,34 @@
+Metadata-Version: 2.4
+Name: devkit-cli
+Version: 1.0.0
+Summary: 开发者工具集命令行工具 - 系统信息、文件操作、任务管理
+Author: Developer
+License: MIT
+Project-URL: Homepage, https://github.com/developer/devkit-cli
+Project-URL: Documentation, https://github.com/developer/devkit-cli#readme
+Project-URL: Repository, https://github.com/developer/devkit-cli
+Keywords: cli,developer-tools,typer,rich
+Classifier: Development Status :: 4 - Beta
+Classifier: Environment :: Console
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Topic :: Utilities
+Classifier: Topic :: Software Development
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: typer>=0.9.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: psutil>=5.9.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: black>=23.0.0; extra == "dev"
+Requires-Dist: ruff>=0.0.260; extra == "dev"
+
+# CLI
